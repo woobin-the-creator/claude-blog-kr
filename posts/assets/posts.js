@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "claude-projects-beta-on-team-and-enterprise.html", date: "2026-11-30", main: "Claude blog", cat: "Product updates",
+      title: "Claude 프로젝트, 이제 Team·Enterprise 플랜에서 베타로 제공", nav: "Claude 프로젝트 Team·Enterprise 베타 · 대화 하나에서 코디네이터가 요청을 병렬 스레드로 분류·실행(웹·데스크톱·모바일), 지침·메모리 이어받기, 기존은 클래식 프로젝트(업그레이드 선택·생성자만), 활용 예 4가지(출시·티켓 패턴·전 저장소 lint·마이그레이션), HIPAA·ZDR·CMEK·Bedrock 조직 제외, Team은 12월 9일부터 기본 켜짐·Enterprise는 소유자가 켬, 한도 더 빨리 소진·가격 변동 없음" },
     { file: "claude-mythos-5-2-in-aws-govcloud.html", date: "2026-11-30", main: "Claude blog", cat: "Product updates",
       title: "검증된 미국 공공 부문 사이버 방어 팀, 이제 AWS GovCloud에서 Claude Mythos로 숨은 취약점을 찾아 고칠 수 있습니다", nav: "Claude Mythos 5.2 in AWS GovCloud · 검증된 미국 공공 부문 보안 팀에 Mythos 5.2·Opus 5.5·Sonnet 5.5 제공(Amazon Bedrock), Mythos 첫 GovCloud·ITAR 워크로드 첫 리전, Cyber Verification Program으로 신청(자격 제한), 익스플로잇 체인 탐지, 제한 프로그램에서 취약점 12.9만 건+, Booz Allen 분석가 1명이 12일에 저장소 138개 검토, 검증이 새 병목" },
     { file: "skills-over-mcp-tasks-and-more.html", date: "2026-11-24", main: "Claude blog", cat: "Product updates",
