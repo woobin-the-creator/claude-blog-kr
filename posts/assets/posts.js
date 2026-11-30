@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "claude-mythos-5-2-in-aws-govcloud.html", date: "2026-11-30", main: "Claude blog", cat: "Product updates",
+      title: "검증된 미국 공공 부문 사이버 방어 팀, 이제 AWS GovCloud에서 Claude Mythos로 숨은 취약점을 찾아 고칠 수 있습니다", nav: "Claude Mythos 5.2 in AWS GovCloud · 검증된 미국 공공 부문 보안 팀에 Mythos 5.2·Opus 5.5·Sonnet 5.5 제공(Amazon Bedrock), Mythos 첫 GovCloud·ITAR 워크로드 첫 리전, Cyber Verification Program으로 신청(자격 제한), 익스플로잇 체인 탐지, 제한 프로그램에서 취약점 12.9만 건+, Booz Allen 분석가 1명이 12일에 저장소 138개 검토, 검증이 새 병목" },
     { file: "skills-over-mcp-tasks-and-more.html", date: "2026-11-24", main: "Claude blog", cat: "Product updates",
       title: "이제 MCP 서버가 Claude와 함께 스킬을 제공하고, 작업을 실행하는 등 더 많은 일을 할 수 있습니다", nav: "Skills over MCP·Tasks·Elicitation · 서버가 도구와 함께 스킬 제공(공개 베타, 필요할 때만 로드·서버와 함께 업데이트, Shopify·HubSpot·Atlassian·Carta), Tasks(오래 걸리는 작업 백그라운드 위임, ZoomInfo)·Elicitation(호출 중 사용자 확인, Supabase·Railway·GitHub) 정식 출시, File Uploads 곧 출시, SDK 월 7억 다운로드·커넥터 1만 개+, 도구 검색 컨텍스트 85%+ 절감" },
     { file: "install-as-app.html", date: "2026-11-24", main: "Claude blog", cat: "Product updates",
