@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "new-ways-to-build-with-claude-on-aws.html", date: "2026-12-02", main: "Claude blog", cat: "Enterprise",
+      title: "AWS에서 Claude로 만드는 새로운 방법", nav: "AWS에서 Claude로 만드는 새로운 방법 · re:Invent 발표 2가지, Claude Managed Agents for Amazon Bedrock(퍼블릭 프리뷰, AWS가 운영·IAM·CloudTrail, 레거시 이전·감사 전 통제 테스트·제품 내장 에이전트), Claude via AWS AI Factories(첫 온프레미스, 고객 데이터 센터에서 추론·Opus·Sonnet·Haiku, Fable은 지역별), AWS용 EFS(자체 S3 버킷·ZDR 호환, Managed Agents 세션 미적용), Bedrock·Platform on AWS·Marketplace Enterprise·Desktop on Bedrock 비교" },
     { file: "claude-managed-agents-for-amazon-bedrock.html", date: "2026-12-02", main: "Claude blog", cat: "Product updates",
       title: "Claude Managed Agents for Amazon Bedrock, 퍼블릭 프리뷰로 제공", nav: "Claude Managed Agents for Amazon Bedrock 퍼블릭 프리뷰 · AWS가 운영(프롬프트·메모리·세션 기록은 AWS 안, 도구·실행 환경은 내 AWS 계정), IAM·CloudTrail·저장 암호화, AgentCore Runtime 세션별 컨테이너·S3 마운트·AgentCore Gateway로 MCP, 레거시 현대화·보안·연구·감사 활용, NRI·Ripple·KnowBe4·Above Security(모델 비용 41%↓), Bedrock vs Claude Platform on AWS vs 네이티브·셀프 호스팅, 추가 요금 없음" },
     { file: "claude-projects-beta-on-team-and-enterprise.html", date: "2026-11-30", main: "Claude blog", cat: "Product updates",
