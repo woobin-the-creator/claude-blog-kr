@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "understanding-the-business-value-of-claude-code.html", date: "2026-12-03", main: "Claude blog", cat: "Claude Code",
+      title: "Claude Code의 비즈니스 가치 이해하기", nav: "Claude Code의 비즈니스 가치 · Anthropic 후원 IDC 연구(미국 기업 4곳: 금융·제조·헬스케어·전문 서비스), 평균 46.7% 시간 절감=주 40시간 중 개발자당 18.7시간, 조직당 연 4,960만 달러(평균 개발자 1,063명), 릴리스 증가·온보딩 단축·현대화·마이그레이션 50%+ 빨라짐, 제품 방향·우선순위·컴플라이언스는 사람에게, 분석 대시보드 Value 탭·기여 지표·스마트 리포트로 자체 검증" },
     { file: "new-ways-to-build-with-claude-on-aws.html", date: "2026-12-02", main: "Claude blog", cat: "Enterprise",
       title: "AWS에서 Claude로 만드는 새로운 방법", nav: "AWS에서 Claude로 만드는 새로운 방법 · re:Invent 발표 2가지, Claude Managed Agents for Amazon Bedrock(퍼블릭 프리뷰, AWS가 운영·IAM·CloudTrail, 레거시 이전·감사 전 통제 테스트·제품 내장 에이전트), Claude via AWS AI Factories(첫 온프레미스, 고객 데이터 센터에서 추론·Opus·Sonnet·Haiku, Fable은 지역별), AWS용 EFS(자체 S3 버킷·ZDR 호환, Managed Agents 세션 미적용), Bedrock·Platform on AWS·Marketplace Enterprise·Desktop on Bedrock 비교" },
     { file: "claude-managed-agents-for-amazon-bedrock.html", date: "2026-12-02", main: "Claude blog", cat: "Product updates",
