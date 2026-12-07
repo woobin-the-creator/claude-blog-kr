@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "how-anthropics-engineers-turn-ideas-into-ai-agents.html", date: "2026-12-07", main: "Claude blog", cat: "Best practices",
+      title: "Anthropic 엔지니어들은 아이디어를 어떻게 AI 에이전트로 만드는가", nav: "아이디어를 AI 에이전트로 만드는 FDE 플레이북 · 5단계 13스텝(우선순위→탐색·설계→구축·eval·섀도 모드→운영 개시→유지), 체크포인트 2개(에이전트 형태인가·만들 준비 됐나)·체크리스트 기술 5+사업 5, 결정론적이면 코드로, ARD 첫날부터, 중앙 에이전트 플랫폼(MCP 게이트웨이·런타임), 합격 기준은 구축 전 서면 합의·프로덕션 테스트 전 고정, 프로덕션 스냅샷+목 MCP로 eval, 실패 군집화 후 패치, 일정 병목은 구축이 아니라 접근·환경·승인" },
     { file: "understanding-the-business-value-of-claude-code.html", date: "2026-12-03", main: "Claude blog", cat: "Claude Code",
       title: "Claude Code의 비즈니스 가치 이해하기", nav: "Claude Code의 비즈니스 가치 · Anthropic 후원 IDC 연구(미국 기업 4곳: 금융·제조·헬스케어·전문 서비스), 평균 46.7% 시간 절감=주 40시간 중 개발자당 18.7시간, 조직당 연 4,960만 달러(평균 개발자 1,063명), 릴리스 증가·온보딩 단축·현대화·마이그레이션 50%+ 빨라짐, 제품 방향·우선순위·컴플라이언스는 사람에게, 분석 대시보드 Value 탭·기여 지표·스마트 리포트로 자체 검증" },
     { file: "new-ways-to-build-with-claude-on-aws.html", date: "2026-12-02", main: "Claude blog", cat: "Enterprise",
