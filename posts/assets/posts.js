@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "workload-authorization-grant.html", date: "2026-12-08", main: "Claude blog", cat: "Product updates",
+      title: "Workload Authorization Grant: 에이전트의 안전한 접근을 위한 오픈 표준", nav: "Workload Authorization Grant(WAG) · OAuth 기반 오픈 표준, 에이전트마다 추적 가능한 신원·범위 한정 접근, 공유 API 키·서비스 계정 문제(누가 호출했는지 모름·과도한 권한·키 일괄 교체), 플랫폼이 수명 짧은 자격 증명 발급→인가 서버가 액세스 토큰, Claude Managed Agents 자격 증명 보관소·Claude Tag 연합 에이전트 접근(Slack 채널별), Datadog·PostHog MCP 서버 지원, Defakto 지원·Okta 준비 중, CVS Health 참조 아키텍처, IETF 초안(Anthropic·Defakto·Okta·OpenAI·Ping Identity), Claude Tag 퍼블릭 베타·Managed Agents 프라이빗 베타" },
     { file: "intuit-quickbooks-in-claude.html", date: "2026-12-08", main: "Claude blog", cat: "Product updates",
       title: "QuickBooks 재무 플랫폼을 Claude 안으로", nav: "QuickBooks in Claude·Intuit Accountant Suite 플러그인 · Intuit 협력, 거래 분류·계정 대사·청구서·연체 인보이스 독촉 초안, 저장 전 검토·승인, 총계정원장 읽기·쓰기(AI 파트너로 처음), 계정 설정(신규 62% 첫 주 은행 연결)·밀린 장부·규칙 학습·손익/현금 흐름, Accountant Suite는 회계사가 전 고객 관리(미국 베타), 변경마다 추적 ID, 8.5만+ 기업·재사용 80%·대사 12만+건, 미국 모든 Claude 플랜·Marketplace 설치" },
     { file: "claude-tag-generally-available-in-slack.html", date: "2026-12-08", main: "Claude blog", cat: "Product updates",
