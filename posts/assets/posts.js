@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "our-prs-doubled-every-45-days.html", date: "2026-12-08", main: "claude.dev", cat: "Engineering",
+      title: "우리 PR은 45일마다 두 배로 늘었다. 코드 리뷰는 이렇게 따라잡았다", nav: "PR 45일마다 2배, 코드 리뷰 따라잡기 · 6~10월 리버트 비율 약 2/3↓(1,000건당 4.9→1.6)·반영 변경 7배+, Claude Approvals(결정론적 정책·세분화 분류기·의도 바뀔 때만 재승인), 인시던트·리버트·카나리 실패로 eval 구축, Code Review가 실제 인시던트 80% 가까이 탐지·리뷰 라운드 감소, 단순한 모델 분류기로 고위험/저위험 분리, 11월 초 96%가 사람 1명 이하·약 1/3은 0명, 매일 도는 바깥 루프, 팀별 중첩 정책(위험·아키텍처·결정·비상 해제), PR Steward, claude.ai 첫 푸시→프로덕션 21→8시간" },
     { file: "unhobbling-agent-harnesses.html", date: "2026-12-08", main: "claude.dev", cat: "Playbooks",
       title: "에이전트 하네스의 족쇄 풀기", nav: "에이전트 하네스의 족쇄 풀기 · 구조 더하기 vs Claude 길 비켜 주기(골디락스 구간은 모델마다 다름), 안티패턴 3갈래: 사라진 빈틈 메우기(검증 의식 +23%·중간 리뷰어 +89%·추론 비계), 푸는 방법 지정(고정 절차·Claude Code 시스템 프롬프트 80%+ 삭제·좁은 도구 대신 SQL·의무 위임 +55%), 자원 신호 숨김(6천 토큰 예산 해결률 41%·경과 시간 표시·부스터 +11%), /doctor prompt-audit·/claude-api prompt-audit·harness-audit로 비용 23%↓" },
     { file: "how-anthropics-engineers-turn-ideas-into-ai-agents.html", date: "2026-12-07", main: "Claude blog", cat: "Best practices",
