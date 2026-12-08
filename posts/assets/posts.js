@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "claude-tag-generally-available-in-slack.html", date: "2026-12-08", main: "Claude blog", cat: "Product updates",
+      title: "Claude Tag, 이제 Slack에서 정식 출시", nav: "Claude Tag Slack 정식 출시 · 스레드에서 @Claude 태그해 일 맡기기, 채널 맥락·메모리·노트로 태그 없이도 참여(@멘션 전용 설정 가능), 100여 개국 2만+ 조직 주간 사용, 개인 커넥터·그룹 DM·Slack Connect·위임 관리·Claude Tag API(베타), GitHub 연결 시 초안 PR·Snowflake 연결 시 쿼리+차트, 인시던트 조사 약 4/5는 태그 없이 시작·보통 1분 내 응답, Carvana 알림 56%↓, 서비스 계정·감사 로그·샌드박스·권한 검사기, 좌석당 요금 없음·사용량 과금·지출 한도, Team·Enterprise(ZDR·CMEK·HIPAA·데이터 레지던시 미지원)" },
     { file: "our-prs-doubled-every-45-days.html", date: "2026-12-08", main: "claude.dev", cat: "Engineering",
       title: "우리 PR은 45일마다 두 배로 늘었다. 코드 리뷰는 이렇게 따라잡았다", nav: "PR 45일마다 2배, 코드 리뷰 따라잡기 · 6~10월 리버트 비율 약 2/3↓(1,000건당 4.9→1.6)·반영 변경 7배+, Claude Approvals(결정론적 정책·세분화 분류기·의도 바뀔 때만 재승인), 인시던트·리버트·카나리 실패로 eval 구축, Code Review가 실제 인시던트 80% 가까이 탐지·리뷰 라운드 감소, 단순한 모델 분류기로 고위험/저위험 분리, 11월 초 96%가 사람 1명 이하·약 1/3은 0명, 매일 도는 바깥 루프, 팀별 중첩 정책(위험·아키텍처·결정·비상 해제), PR Steward, claude.ai 첫 푸시→프로덕션 21→8시간" },
     { file: "unhobbling-agent-harnesses.html", date: "2026-12-08", main: "claude.dev", cat: "Playbooks",
