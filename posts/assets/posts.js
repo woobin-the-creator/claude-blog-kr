@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "intuit-quickbooks-in-claude.html", date: "2026-12-08", main: "Claude blog", cat: "Product updates",
+      title: "QuickBooks 재무 플랫폼을 Claude 안으로", nav: "QuickBooks in Claude·Intuit Accountant Suite 플러그인 · Intuit 협력, 거래 분류·계정 대사·청구서·연체 인보이스 독촉 초안, 저장 전 검토·승인, 총계정원장 읽기·쓰기(AI 파트너로 처음), 계정 설정(신규 62% 첫 주 은행 연결)·밀린 장부·규칙 학습·손익/현금 흐름, Accountant Suite는 회계사가 전 고객 관리(미국 베타), 변경마다 추적 ID, 8.5만+ 기업·재사용 80%·대사 12만+건, 미국 모든 Claude 플랜·Marketplace 설치" },
     { file: "claude-tag-generally-available-in-slack.html", date: "2026-12-08", main: "Claude blog", cat: "Product updates",
       title: "Claude Tag, 이제 Slack에서 정식 출시", nav: "Claude Tag Slack 정식 출시 · 스레드에서 @Claude 태그해 일 맡기기, 채널 맥락·메모리·노트로 태그 없이도 참여(@멘션 전용 설정 가능), 100여 개국 2만+ 조직 주간 사용, 개인 커넥터·그룹 DM·Slack Connect·위임 관리·Claude Tag API(베타), GitHub 연결 시 초안 PR·Snowflake 연결 시 쿼리+차트, 인시던트 조사 약 4/5는 태그 없이 시작·보통 1분 내 응답, Carvana 알림 56%↓, 서비스 계정·감사 로그·샌드박스·권한 검사기, 좌석당 요금 없음·사용량 과금·지출 한도, Team·Enterprise(ZDR·CMEK·HIPAA·데이터 레지던시 미지원)" },
     { file: "our-prs-doubled-every-45-days.html", date: "2026-12-08", main: "claude.dev", cat: "Engineering",
