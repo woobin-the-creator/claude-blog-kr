@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "microsoft-purview-sensitivity-labels.html", date: "2026-12-09", main: "Claude blog", cat: "Product updates",
+      title: "Claude Enterprise, Microsoft Purview 민감도 레이블(MIP) 지원", nav: "Microsoft Purview 민감도 레이블(MIP) 지원 · Microsoft 365 커넥터·Claude for Excel/PowerPoint/Word/Outlook에서 레이블 붙은 파일·이메일 차단(Entra 테넌트 연결·목록 하나, M365 접근 권한은 그대로), 추론 훅 파일 검사(베타)로 채팅·프로젝트 업로드 시 레이블·내용 기준 허용/거부(거부 파일은 저장·전달 안 함, 내용 전송은 별도 설정), Compliance API Activity Feed 업로드 이벤트에 레이블 ID(SIEM 알림), 보안 센터 GA(모범 사례 비교·증명·PDF 보고서·사용자 지정 역할), Admin·Compliance API 커넥터 조회(베타, HIPAA 제외)" },
     { file: "explore-artifacts.html", date: "2026-12-09", main: "Claude blog", cat: "Product updates",
       title: "동료가 공유한 아티팩트를 찾아보고 그 위에 만들어 보세요", nav: "Explore 페이지(베타) · 동료가 공유한 아티팩트를 쓰거나 “Make your own”으로 비공개 사본 만들기, Team·Enterprise 회사 전용 페이지+누구나 보는 공개 페이지(Anthropic·초대 크리에이터 큐레이션, EU·영국 제외), 관리자 추천 고정, Klaviyo 올해 아티팩트 7,000개+, 회사 페이지는 열 수 있는 것만 표시·사본에 원본 파일·저장 데이터 포함 가능, 공개 사본엔 저장 데이터 없음, Ultra는 사용자 이름·공개 프로필(변경 불가), Team 기본 켜짐·Enterprise는 소유자가 켬·HIPAA 미지원" },
     { file: "async-tools.html", date: "2026-12-09", main: "Claude blog", cat: "Product updates",
