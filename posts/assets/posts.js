@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "explore-artifacts.html", date: "2026-12-09", main: "Claude blog", cat: "Product updates",
+      title: "동료가 공유한 아티팩트를 찾아보고 그 위에 만들어 보세요", nav: "Explore 페이지(베타) · 동료가 공유한 아티팩트를 쓰거나 “Make your own”으로 비공개 사본 만들기, Team·Enterprise 회사 전용 페이지+누구나 보는 공개 페이지(Anthropic·초대 크리에이터 큐레이션, EU·영국 제외), 관리자 추천 고정, Klaviyo 올해 아티팩트 7,000개+, 회사 페이지는 열 수 있는 것만 표시·사본에 원본 파일·저장 데이터 포함 가능, 공개 사본엔 저장 데이터 없음, Ultra는 사용자 이름·공개 프로필(변경 불가), Team 기본 켜짐·Enterprise는 소유자가 켬·HIPAA 미지원" },
     { file: "async-tools.html", date: "2026-12-09", main: "Claude blog", cat: "Product updates",
       title: "도구를 기다리는 동안에도 에이전트가 계속 일하게 하기", nav: "비동기 도구(async tools) 정식 출시 · Messages API GA·Claude Managed Agents(퍼블릭 베타)에서도 사용, 결과가 나중에 온다고 알리면 Claude가 다른 작업 진행(20분 테스트 스위트 도는 동안 릴리스 노트 작성), 테스트·대규모 데이터 분석·다문서 검색에 적합, 기존 도구 정의 유지·호출마다 선택, Managed Agents는 세션 생성 시 켜면 서브에이전트도 계속 작업·메시지 응답, Opus 4.8 이상, Google 관리형·Microsoft Foundry는 Messages API만" },
     { file: "workload-authorization-grant.html", date: "2026-12-08", main: "Claude blog", cat: "Product updates",
