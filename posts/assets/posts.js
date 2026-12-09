@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "async-tools.html", date: "2026-12-09", main: "Claude blog", cat: "Product updates",
+      title: "도구를 기다리는 동안에도 에이전트가 계속 일하게 하기", nav: "비동기 도구(async tools) 정식 출시 · Messages API GA·Claude Managed Agents(퍼블릭 베타)에서도 사용, 결과가 나중에 온다고 알리면 Claude가 다른 작업 진행(20분 테스트 스위트 도는 동안 릴리스 노트 작성), 테스트·대규모 데이터 분석·다문서 검색에 적합, 기존 도구 정의 유지·호출마다 선택, Managed Agents는 세션 생성 시 켜면 서브에이전트도 계속 작업·메시지 응답, Opus 4.8 이상, Google 관리형·Microsoft Foundry는 Messages API만" },
     { file: "workload-authorization-grant.html", date: "2026-12-08", main: "Claude blog", cat: "Product updates",
       title: "Workload Authorization Grant: 에이전트의 안전한 접근을 위한 오픈 표준", nav: "Workload Authorization Grant(WAG) · OAuth 기반 오픈 표준, 에이전트마다 추적 가능한 신원·범위 한정 접근, 공유 API 키·서비스 계정 문제(누가 호출했는지 모름·과도한 권한·키 일괄 교체), 플랫폼이 수명 짧은 자격 증명 발급→인가 서버가 액세스 토큰, Claude Managed Agents 자격 증명 보관소·Claude Tag 연합 에이전트 접근(Slack 채널별), Datadog·PostHog MCP 서버 지원, Defakto 지원·Okta 준비 중, CVS Health 참조 아키텍처, IETF 초안(Anthropic·Defakto·Okta·OpenAI·Ping Identity), Claude Tag 퍼블릭 베타·Managed Agents 프라이빗 베타" },
     { file: "intuit-quickbooks-in-claude.html", date: "2026-12-08", main: "Claude blog", cat: "Product updates",
