@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "claude-duet-waitlist-lifted.html", date: "2026-12-10", main: "Claude blog", cat: "Product updates",
+      title: "Claude Duet과 함께하는 새로운 업무 리듬", nav: "Claude Duet 리서치 프리뷰 종료·대기자 명단 해제 · 150여 개국 Pro·Max·Ultra·Team(iOS·Android·Mac·웹, EEA·영국·스위스 준비 중), Enterprise는 프라이빗 베타 신청, 기본 모델 Opus 5.5·클라우드 자체 컴퓨터·브라우저·아침 브리핑, 개선 4가지(일 더 끝내기·커넥터·플러그인 15,000+·확인 요청 약 1/3↓·추천안 제시·상시 규칙, Claude Code 세션·프로젝트 조율·Auto 모드, 브라우저 지켜보기·넘겨받기·1Password·Tasks 탭), 분류기 안전장치·기록 삭제·글쓰기 스타일 학습 전 확인, Harvey·Rillet·Snyk·Pave 사례, Claude·Claude Code와 같은 사용 한도" },
     { file: "microsoft-purview-sensitivity-labels.html", date: "2026-12-09", main: "Claude blog", cat: "Product updates",
       title: "Claude Enterprise, Microsoft Purview 민감도 레이블(MIP) 지원", nav: "Microsoft Purview 민감도 레이블(MIP) 지원 · Microsoft 365 커넥터·Claude for Excel/PowerPoint/Word/Outlook에서 레이블 붙은 파일·이메일 차단(Entra 테넌트 연결·목록 하나, M365 접근 권한은 그대로), 추론 훅 파일 검사(베타)로 채팅·프로젝트 업로드 시 레이블·내용 기준 허용/거부(거부 파일은 저장·전달 안 함, 내용 전송은 별도 설정), Compliance API Activity Feed 업로드 이벤트에 레이블 ID(SIEM 알림), 보안 센터 GA(모범 사례 비교·증명·PDF 보고서·사용자 지정 역할), Admin·Compliance API 커넥터 조회(베타, HIPAA 제외)" },
     { file: "explore-artifacts.html", date: "2026-12-09", main: "Claude blog", cat: "Product updates",
