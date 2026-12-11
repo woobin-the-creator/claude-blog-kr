@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "giving-defenders-the-advantage-in-the-ai-transition.html", date: "2026-12-11", main: "Claude blog", cat: "Best practices",
+      title: "AI 전환기에 방어자에게 우위를 주기", nav: "AI 시대 방어자 우위 · Anthropic 사이버보안 리드 Michael Moore, 시리즈 1편 · PHP2Shell·Mythos Preview 제로데이·Project Glasswing·Fable 5 안전장치, 장기적으로 AI는 방어에 유리(형식 검증), 지금 할 6단계(인터넷 노출 축소·공격 표면 분석 스킬, 노출 시스템 24시간 내 패치·CISA KEV, 패스키·보안 키와 계정 복구 잠금, 앱·키 상시 권한 축소, EDR 전면 설치·차단·격리 권한 사전 지정, 로그 중앙 보관 90일+·에이전트 읽기 전용 분석·Defense Access)" },
     { file: "claude-duet-waitlist-lifted.html", date: "2026-12-10", main: "Claude blog", cat: "Product updates",
       title: "Claude Duet과 함께하는 새로운 업무 리듬", nav: "Claude Duet 리서치 프리뷰 종료·대기자 명단 해제 · 150여 개국 Pro·Max·Ultra·Team(iOS·Android·Mac·웹, EEA·영국·스위스 준비 중), Enterprise는 프라이빗 베타 신청, 기본 모델 Opus 5.5·클라우드 자체 컴퓨터·브라우저·아침 브리핑, 개선 4가지(일 더 끝내기·커넥터·플러그인 15,000+·확인 요청 약 1/3↓·추천안 제시·상시 규칙, Claude Code 세션·프로젝트 조율·Auto 모드, 브라우저 지켜보기·넘겨받기·1Password·Tasks 탭), 분류기 안전장치·기록 삭제·글쓰기 스타일 학습 전 확인, Harvey·Rillet·Snyk·Pave 사례, Claude·Claude Code와 같은 사용 한도" },
     { file: "microsoft-purview-sensitivity-labels.html", date: "2026-12-09", main: "Claude blog", cat: "Product updates",
