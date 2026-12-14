@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "dont-let-infrastructure-slow-down-your-agent-build.html", date: "2026-12-14", main: "Claude blog", cat: "Best practices",
+      title: "인프라 때문에 에이전트 구축이 늦어지지 않게 하세요", nav: "인프라 때문에 에이전트 구축이 늦어지지 않게 · FDE 15명 중 14명이 시작 시점에 인프라 없었다(데이터 접근 약 5개월·프로덕션 MCP 서버 약 2개월), 도구 호출 약 100만 건 중 절반이 소프트웨어 엔지니어링, 매입채무 송장 예외 에이전트 예시, 프로덕션 준비 스택 7가지(백엔드 접근·용량, 테스트 케이스 스키마·데이터 수집, MCP 게이트웨이, 런타임, 관측성 플랫폼, 평가 하네스, 릴리스 CI/CD), 고정 사본으로 종결 건=정답 데이터, 전문가는 실제 사례로 규칙화, 자기 개선 루프·홀드아웃, 첫 주 요청 표·점검 질문 9개, 다 필요 없는 경우(프로토타입·단일 호출·정적 문서·빠른 성과)" },
     { file: "auto-model-router.html", date: "2026-12-14", main: "Claude blog", cat: "Product updates",
       title: "Claude Enterprise용 모델 라우터를 소개합니다", nav: "Claude Enterprise 모델 라우터(Auto, 베타) · 통합 Claude 환경(채팅+Cowork), 관리자가 켜면 모델 선택기 기본값 Auto, 새 채팅 첫 메시지로 모델(Haiku·Sonnet·Opus 5.5)·노력 수준 선택(단순=Haiku·일상=Sonnet·복잡·고위험=Opus, 인사로 시작하면 Sonnet), 프롬프트 캐시 위해 대체로 같은 모델 유지(캐시 재사용 약 5~10%), 테스트상 비용 대략 중립(작은 모델 기본이던 조직은 약간 증가), 추가 요금 없음, Analytics 새 페이지, 옵트인·조직/사용자 지정 역할, 3개 모델 제한 무시(Fable 제한 유지), Efficient 모드·ZDR·HIPAA·CMEK 조직 미지원, Tourplan 인용" },
     { file: "giving-defenders-the-advantage-in-the-ai-transition.html", date: "2026-12-11", main: "Claude blog", cat: "Best practices",
