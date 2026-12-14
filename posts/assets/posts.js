@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "introducing-reseller-program.html", date: "2026-12-14", main: "Claude blog", cat: "Enterprise",
+      title: "Claude 파트너 네트워크 리셀러 프로그램을 소개합니다", nav: "Claude 파트너 네트워크 리셀러 프로그램 · 일본·한국 먼저 출시, 초기 파트너 9곳(일본 Classmethod·KDDI iret·NEC·NRI·Serverworks, 한국 삼성SDS·LG CNS·메가존클라우드·SK AX), 리셀러=판매·상업 관계 보유 vs 서비스 파트너=배포·구축, 현지 언어·통화·기존 계약으로 구매, 일본 Claude 기업 고객 2025년 10월 이후 10배, LG CNS 20년 된 건설사 PM 시스템 7개월 재구축, Partner Academy 인증·Anthropic 지원 기술 지원·계약 1건·인보이스 1장·Amazon Bedrock 재판매(약정 클라우드 지출 활용), 직접·Bedrock·Google Cloud·Microsoft Foundry 구매도 유지, 파트너 9곳 인용, 파트너 지원 1억 달러" },
     { file: "dont-let-infrastructure-slow-down-your-agent-build.html", date: "2026-12-14", main: "Claude blog", cat: "Best practices",
       title: "인프라 때문에 에이전트 구축이 늦어지지 않게 하세요", nav: "인프라 때문에 에이전트 구축이 늦어지지 않게 · FDE 15명 중 14명이 시작 시점에 인프라 없었다(데이터 접근 약 5개월·프로덕션 MCP 서버 약 2개월), 도구 호출 약 100만 건 중 절반이 소프트웨어 엔지니어링, 매입채무 송장 예외 에이전트 예시, 프로덕션 준비 스택 7가지(백엔드 접근·용량, 테스트 케이스 스키마·데이터 수집, MCP 게이트웨이, 런타임, 관측성 플랫폼, 평가 하네스, 릴리스 CI/CD), 고정 사본으로 종결 건=정답 데이터, 전문가는 실제 사례로 규칙화, 자기 개선 루프·홀드아웃, 첫 주 요청 표·점검 질문 9개, 다 필요 없는 경우(프로토타입·단일 호출·정적 문서·빠른 성과)" },
     { file: "auto-model-router.html", date: "2026-12-14", main: "Claude blog", cat: "Product updates",
