@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "make-widgets.html", date: "2026-12-14", main: "Claude blog", cat: "Product updates",
+      title: "Claude로 나만의 휴대폰 위젯 만들기", nav: "Claude로 휴대폰 홈 화면 위젯 만들기(베타, Pro·Max·Ultra) · iPhone·iPad·Android, 원하는 내용·모양을 말하면 Claude가 제작·수정, 예시 프롬프트 4개(회의 준비·출시 카운트다운·스토어 주문(Android, 위젯 안 질문)·피클볼 스코어보드), 위젯당 연결 앱 1개 또는 승인한 웹사이트, 앱 닫혀도 15~60분마다 갱신(7일 미접속 시 일시 중지), 생성·위젯의 Claude 요청 모두 사용량 한도 포함, Android는 스크롤·직접 입력·배경화면 맞춤, 공유 불가·건강·금융 커넥터 대부분 미지원, iOS 26.4+·Android 12+" },
     { file: "introducing-reseller-program.html", date: "2026-12-14", main: "Claude blog", cat: "Enterprise",
       title: "Claude 파트너 네트워크 리셀러 프로그램을 소개합니다", nav: "Claude 파트너 네트워크 리셀러 프로그램 · 일본·한국 먼저 출시, 초기 파트너 9곳(일본 Classmethod·KDDI iret·NEC·NRI·Serverworks, 한국 삼성SDS·LG CNS·메가존클라우드·SK AX), 리셀러=판매·상업 관계 보유 vs 서비스 파트너=배포·구축, 현지 언어·통화·기존 계약으로 구매, 일본 Claude 기업 고객 2025년 10월 이후 10배, LG CNS 20년 된 건설사 PM 시스템 7개월 재구축, Partner Academy 인증·Anthropic 지원 기술 지원·계약 1건·인보이스 1장·Amazon Bedrock 재판매(약정 클라우드 지출 활용), 직접·Bedrock·Google Cloud·Microsoft Foundry 구매도 유지, 파트너 9곳 인용, 파트너 지원 1억 달러" },
     { file: "dont-let-infrastructure-slow-down-your-agent-build.html", date: "2026-12-14", main: "Claude blog", cat: "Best practices",
