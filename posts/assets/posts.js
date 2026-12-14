@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "auto-model-router.html", date: "2026-12-14", main: "Claude blog", cat: "Product updates",
+      title: "Claude Enterprise용 모델 라우터를 소개합니다", nav: "Claude Enterprise 모델 라우터(Auto, 베타) · 통합 Claude 환경(채팅+Cowork), 관리자가 켜면 모델 선택기 기본값 Auto, 새 채팅 첫 메시지로 모델(Haiku·Sonnet·Opus 5.5)·노력 수준 선택(단순=Haiku·일상=Sonnet·복잡·고위험=Opus, 인사로 시작하면 Sonnet), 프롬프트 캐시 위해 대체로 같은 모델 유지(캐시 재사용 약 5~10%), 테스트상 비용 대략 중립(작은 모델 기본이던 조직은 약간 증가), 추가 요금 없음, Analytics 새 페이지, 옵트인·조직/사용자 지정 역할, 3개 모델 제한 무시(Fable 제한 유지), Efficient 모드·ZDR·HIPAA·CMEK 조직 미지원, Tourplan 인용" },
     { file: "giving-defenders-the-advantage-in-the-ai-transition.html", date: "2026-12-11", main: "Claude blog", cat: "Best practices",
       title: "AI 전환기에 방어자에게 우위를 주기", nav: "AI 시대 방어자 우위 · Anthropic 사이버보안 리드 Michael Moore, 시리즈 1편 · PHP2Shell·Mythos Preview 제로데이·Project Glasswing·Fable 5 안전장치, 장기적으로 AI는 방어에 유리(형식 검증), 지금 할 6단계(인터넷 노출 축소·공격 표면 분석 스킬, 노출 시스템 24시간 내 패치·CISA KEV, 패스키·보안 키와 계정 복구 잠금, 앱·키 상시 권한 축소, EDR 전면 설치·차단·격리 권한 사전 지정, 로그 중앙 보관 90일+·에이전트 읽기 전용 분석·Defense Access)" },
     { file: "claude-duet-waitlist-lifted.html", date: "2026-12-10", main: "Claude blog", cat: "Product updates",
