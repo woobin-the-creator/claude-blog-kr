@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "claude-science-easier-to-use-and-share.html", date: "2026-12-15", main: "Claude blog", cat: "Product updates",
+      title: "Claude Science를 더 쉽게 쓰고 공유하기", nav: "Claude Science, 독립 앱에서 Claude(웹·데스크톱) 안으로 · 과학 DB 검색·내 클러스터에서 장시간 분석·GPU 작업·재현 가능한 그림(코드 동봉), Team·Enterprise 작업 공유, 설치 불필요·다른 컴퓨터·모바일에서 진행 확인, 사례(천체물리 전천 자외선 지도 며칠·화학 QC 시료 25분 내 순도 96.4% vs 96.33%·물리 9루프 산란 진폭), 독립 앱은 Pro·Max·Ultra·Team 2026-12-16·Enterprise 2027-01-08까지, 작업은 로컬 저장이라 claude.ai/move-claude-science로 직접 이전(Team·Enterprise는 관리자 허용 필요), 연결한 클러스터는 재설정, 베타·유료 플랜 포함·가격 변동 없음, 생명과학 플러그인(PubMed·UniProt·GEO)·생명과학 검증 프로그램" },
     { file: "make-widgets.html", date: "2026-12-14", main: "Claude blog", cat: "Product updates",
       title: "Claude로 나만의 휴대폰 위젯 만들기", nav: "Claude로 휴대폰 홈 화면 위젯 만들기(베타, Pro·Max·Ultra) · iPhone·iPad·Android, 원하는 내용·모양을 말하면 Claude가 제작·수정, 예시 프롬프트 4개(회의 준비·출시 카운트다운·스토어 주문(Android, 위젯 안 질문)·피클볼 스코어보드), 위젯당 연결 앱 1개 또는 승인한 웹사이트, 앱 닫혀도 15~60분마다 갱신(7일 미접속 시 일시 중지), 생성·위젯의 Claude 요청 모두 사용량 한도 포함, Android는 스크롤·직접 입력·배경화면 맞춤, 공유 불가·건강·금융 커넥터 대부분 미지원, iOS 26.4+·Android 12+" },
     { file: "introducing-reseller-program.html", date: "2026-12-14", main: "Claude blog", cat: "Enterprise",
