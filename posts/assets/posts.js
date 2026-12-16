@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "rethinking-claude-code-best-practices.html", date: "2026-12-16", main: "claude.dev", cat: "Playbooks",
+      title: "Claude Code 모범 사례 다시 생각하기", nav: "Claude Code 모범 사례 다시 생각하기 · Lydia Hallie, 모범 사례가 프롬프트→설정으로 이동, 우리가 하던 일을 모델·하네스·환경이 넘겨받음, 4부(조종·승인·확인·조율): /doctor prompt-audit로 IMPORTANT·폴더 설명 등 낡은 지시 제거, auto 모드 기본(분류기, 테스터 14% vs auto 89% 차단)·예전 allow 규칙 정리·autoMode environment/allow/soft_deny/hard_deny, 되돌릴 수 없는 것엔 deny 규칙(Bash는 텍스트만 일치), 샌드박스(strict·failIfUnavailable·credentials.envVars, 보안 경계 아님), 클라우드 세션(네트워크 Limited·네트워크 시크릿), 인수 테스트 먼저·verify 스킬, Stop 훅 exit 2·scripts/check.sh·3회 후 포기, 모든 PR에 같은 CI·CODEOWNERS·브랜치 보호·auto-fix, Claude 선리뷰·REVIEW.md(nit 5개)·위험도별 사람 0/1/2명·/ship·Claude Ship, Projects 코디네이터·스레드(저장소 deny·훅 미적용), 전체 설정 프롬프트" },
     { file: "claude-science-easier-to-use-and-share.html", date: "2026-12-15", main: "Claude blog", cat: "Product updates",
       title: "Claude Science를 더 쉽게 쓰고 공유하기", nav: "Claude Science, 독립 앱에서 Claude(웹·데스크톱) 안으로 · 과학 DB 검색·내 클러스터에서 장시간 분석·GPU 작업·재현 가능한 그림(코드 동봉), Team·Enterprise 작업 공유, 설치 불필요·다른 컴퓨터·모바일에서 진행 확인, 사례(천체물리 전천 자외선 지도 며칠·화학 QC 시료 25분 내 순도 96.4% vs 96.33%·물리 9루프 산란 진폭), 독립 앱은 Pro·Max·Ultra·Team 2026-12-16·Enterprise 2027-01-08까지, 작업은 로컬 저장이라 claude.ai/move-claude-science로 직접 이전(Team·Enterprise는 관리자 허용 필요), 연결한 클러스터는 재설정, 베타·유료 플랜 포함·가격 변동 없음, 생명과학 플러그인(PubMed·UniProt·GEO)·생명과학 검증 프로그램" },
     { file: "make-widgets.html", date: "2026-12-14", main: "Claude blog", cat: "Product updates",
