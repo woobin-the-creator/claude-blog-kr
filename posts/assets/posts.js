@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "connect-plugins-with-claude-account.html", date: "2026-12-16", main: "Claude blog", cat: "Product updates",
+      title: "Claude 계정으로 사용자가 플러그인에 가입하고 연결하게 하세요", nav: "Claude로 로그인(Sign in with Claude) 플러그인 지원(베타) · 지원 플러그인에 Claude 계정으로 가입·로그인, 개발자는 플러그인 MCP 서버에서 Claude를 로그인 옵션으로 추가(신규 사용자 확보·가입 이탈 감소, 기존 계정 연결), 자체 앱·웹사이트 로그인 페이지에도 추가 가능·Claude Platform 결제 연결, Team·Enterprise 자동 연결(auto-connect)과 함께 동작, 지원 플러그인 22곳(Airtable·Apollo·Clerk·Consensus·Descript·Evernote·Harvest·HyperFrames·Lucid·monday.com·Netlify·Runway·Sentry·Supabase·Supermetrics·Vercel·vidIQ·Webflow·Wix·WordPress.com·Zapier·Zoho, HubSpot·Plaud 곧), Free·Pro·Max·Ultra·Team 베타, 계정 생성·로그인 전용(크레딧·플랜 사용량 미포함), Claude Console에서 OAuth 앱 생성" },
     { file: "rethinking-claude-code-best-practices.html", date: "2026-12-16", main: "claude.dev", cat: "Playbooks",
       title: "Claude Code 모범 사례 다시 생각하기", nav: "Claude Code 모범 사례 다시 생각하기 · Lydia Hallie, 모범 사례가 프롬프트→설정으로 이동, 우리가 하던 일을 모델·하네스·환경이 넘겨받음, 4부(조종·승인·확인·조율): /doctor prompt-audit로 IMPORTANT·폴더 설명 등 낡은 지시 제거, auto 모드 기본(분류기, 테스터 14% vs auto 89% 차단)·예전 allow 규칙 정리·autoMode environment/allow/soft_deny/hard_deny, 되돌릴 수 없는 것엔 deny 규칙(Bash는 텍스트만 일치), 샌드박스(strict·failIfUnavailable·credentials.envVars, 보안 경계 아님), 클라우드 세션(네트워크 Limited·네트워크 시크릿), 인수 테스트 먼저·verify 스킬, Stop 훅 exit 2·scripts/check.sh·3회 후 포기, 모든 PR에 같은 CI·CODEOWNERS·브랜치 보호·auto-fix, Claude 선리뷰·REVIEW.md(nit 5개)·위험도별 사람 0/1/2명·/ship·Claude Ship, Projects 코디네이터·스레드(저장소 deny·훅 미적용), 전체 설정 프롬프트" },
     { file: "claude-for-microsoft-365-enterprise.html", date: "2026-12-16", main: "Claude blog", cat: "Product updates",
