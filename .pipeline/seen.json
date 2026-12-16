@@ -60,6 +60,7 @@
     "claude-mythos-5-2-in-aws-govcloud",
     "claude-opus-5-5-built-for-coding-sessions-that-use-more-context",
     "claude-projects-beta-on-team-and-enterprise",
+    "claude-science-easier-to-use-and-share",
     "claude-tag-generally-available-in-slack",
     "claude-tag-guide-for-startups",
     "claude-tag-now-reads-even-more-of-the-room",
@@ -141,6 +142,7 @@
     "preparing-your-security-program-for-ai-accelerated-offense",
     "projects-redesigned",
     "reducing-cost-and-improving-performance-with-claude-platform",
+    "rethinking-claude-code-best-practices",
     "run-claude-code-sessions-on-your-own-compute",
     "safely-scaling-multi-agent-teams-with-fable-5-2",
     "salesforce-in-claude",
@@ -182,7 +184,6 @@
     "working-with-claude-fable-5-in-claude-cowork",
     "workload-authorization-grant",
     "workload-identity-federation",
-    "zero-data-retention-with-enterprise-frontier-safeguards",
-    "claude-science-easier-to-use-and-share"
+    "zero-data-retention-with-enterprise-frontier-safeguards"
   ]
 }
