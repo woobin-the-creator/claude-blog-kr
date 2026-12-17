@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "how-t-mobile-uses-claude.html", date: "2026-12-17", main: "Claude blog", cat: "Enterprise",
+      title: "T-Mobile은 Claude로 고객 경험을 어떻게 새롭게 그리는가", nav: "T-Mobile의 Claude 활용 · 고객 1억 4천만 명, 사내 엔지니어링 확대·SDLC 전반에 Claude, T-Mix(11월 5일 전국 출시, 요금제·혜택 개인화)를 몇 달 만에, Claude Code로 지식 그래프(시스템 지도) 먼저 만들고 의존성 파악·복잡한 시스템 주말 한 번에 매핑, NexCode(사내 AI 개발 플랫폼: 요구사항→표준 코드·단위 테스트·작성 중 리뷰, T-Life 기능 출시 속도 2배·치명적 문제 70% 1차 리뷰에서 포착·화면·분석 개발 3배(3일→1일)·릴리스 주기 2배), MIRA(고객 문제 조사 에이전트: 근본 원인·수정안→담당 개발자·엔지니어 승인, 단순 API 장애 원인 찾기 절반 이상 단축, 몇 시간~며칠→몇 분), 사람 검토·보안·거버넌스 검토 후 확대, CIO Jeff Simon 인용" },
     { file: "how-the-claude-code-team-uses-artifacts.html", date: "2026-12-16", main: "Claude blog", cat: "Best practices",
       title: "Claude Code 팀은 아티팩트를 이렇게 씁니다", nav: "Claude Code 팀의 아티팩트 활용법 · Kevin Martin, “얼마나 오래 쓸모 있을까?”로 일회성(ephemeral) vs 살아 있는(living) 아티팩트 구분·비교 표(역할·누가 여나·데이터·관리·끝나는 시점·예시), 일회성 예시(출시 타임라인 가설 검증·커뮤니티 이벤트 피드백 모음·Claude Meetings 화이트보드·리뷰 브리프·미드풋 프로토타입·설계 결정 아티팩트→스킬 저장), 살아 있는 예시(Claude Tag 루틴으로 갱신하는 Project Tracker·Claude Data 상시 대시보드·예약 작업으로 갱신하는 개인 리뷰 큐), 최신 유지 4가지(같은 URL 새 버전·열람자 커넥터로 라이브 데이터·방문 간 저장 기본 100MB·클라우드 예약 작업), 버리기 전에 프롬프트·레이아웃 남기기, 시작 프롬프트 2개" },
     { file: "connect-plugins-with-claude-account.html", date: "2026-12-16", main: "Claude blog", cat: "Product updates",
