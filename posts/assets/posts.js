@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "how-teams-evaluate-new-models.html", date: "2026-12-17", main: "Claude blog", cat: "Best practices",
+      title: "새 모델을 평가하는 방법: 여섯 팀에게서 배운 네 가지 모범 사례", nav: "새 모델 평가 모범 사례 4가지 · Sara Mote, 공개 벤치마크 포화(SWE-bench Pro 일부 Opus 5.5 89.9%·Fable 5.2 93%)·인프라 노이즈, ① 실제 업무로 평가(Rogo BigFinance Bench 928과제·채점 기준 15,656개·과제당 평균 17개, Walleye Capital 실제 코드 체크아웃·시장 데이터), ② 새 모델마다 effort 재테스트(Optiver 인턴 시험 88문항 표: Opus 5.5 medium 75.7% vs Opus 5 extra-high 75.0%·출력 토큰 53%↓, 에이전틱 코딩 턴 31%·토큰 21%↓, Deloitte 최저 effort로 버그 72% vs 56%·분석 3질문·수정 시간까지 비용, Factory 첫 medium 기본값·토큰 20~25%↓), ③ 통과/실패 이상 채점(Box 함정 루브릭·반복 실행 일관성·토큰 1/3, Deloitte 놓친 버그+잘못된 경보 함께), ④ 평가 자체 점검(Optiver 나노초 타임스탬프 부동소수점 함정 96.3% vs 93.2%·8개 모델 중 1위·더 어려운 평가, Rogo 다 통과하는 과제 은퇴), 체크리스트 4개, 추천 읽을거리" },
     { file: "how-t-mobile-uses-claude.html", date: "2026-12-17", main: "Claude blog", cat: "Enterprise",
       title: "T-Mobile은 Claude로 고객 경험을 어떻게 새롭게 그리는가", nav: "T-Mobile의 Claude 활용 · 고객 1억 4천만 명, 사내 엔지니어링 확대·SDLC 전반에 Claude, T-Mix(11월 5일 전국 출시, 요금제·혜택 개인화)를 몇 달 만에, Claude Code로 지식 그래프(시스템 지도) 먼저 만들고 의존성 파악·복잡한 시스템 주말 한 번에 매핑, NexCode(사내 AI 개발 플랫폼: 요구사항→표준 코드·단위 테스트·작성 중 리뷰, T-Life 기능 출시 속도 2배·치명적 문제 70% 1차 리뷰에서 포착·화면·분석 개발 3배(3일→1일)·릴리스 주기 2배), MIRA(고객 문제 조사 에이전트: 근본 원인·수정안→담당 개발자·엔지니어 승인, 단순 API 장애 원인 찾기 절반 이상 단축, 몇 시간~며칠→몇 분), 사람 검토·보안·거버넌스 검토 후 확대, CIO Jeff Simon 인용" },
     { file: "how-the-claude-code-team-uses-artifacts.html", date: "2026-12-16", main: "Claude blog", cat: "Best practices",
