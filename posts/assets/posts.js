@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "offer-zero-data-retention-with-enterprise-frontier-safeguards.html", date: "2026-12-17", main: "Claude blog", cat: "Product updates",
+      title: "Enterprise Frontier Safeguards로 자격을 갖춘 고객에게 데이터 무보존(Zero Data Retention)을 제공하세요", nav: "EFS ZDR을 내 고객에게 · 퍼블릭 베타, Claude 위 제품에서 고객에게 ZDR+자동 안전 모니터링(Fable 5.2 등 최상위 모델), 100곳+·Fortune 100의 1/4과 개발, Blitzy·Harvey·Rogo 인용, 분류기는 요청 단위·모니터링은 여러 요청 패턴, 보장 3가지(무보존·사람 검토 없음·학습 안 함), 스토리지 관리 주체(고객 vs 우리)·S3/GCS, 고객별 User Profile, Safety Case·SIEM 연동, Claude Platform·AWS·Bedrock·Google Cloud(Foundry 예정)" },
     { file: "how-teams-evaluate-new-models.html", date: "2026-12-17", main: "Claude blog", cat: "Best practices",
       title: "새 모델을 평가하는 방법: 여섯 팀에게서 배운 네 가지 모범 사례", nav: "새 모델 평가 모범 사례 4가지 · Sara Mote, 공개 벤치마크 포화(SWE-bench Pro 일부 Opus 5.5 89.9%·Fable 5.2 93%)·인프라 노이즈, ① 실제 업무로 평가(Rogo BigFinance Bench 928과제·채점 기준 15,656개·과제당 평균 17개, Walleye Capital 실제 코드 체크아웃·시장 데이터), ② 새 모델마다 effort 재테스트(Optiver 인턴 시험 88문항 표: Opus 5.5 medium 75.7% vs Opus 5 extra-high 75.0%·출력 토큰 53%↓, 에이전틱 코딩 턴 31%·토큰 21%↓, Deloitte 최저 effort로 버그 72% vs 56%·분석 3질문·수정 시간까지 비용, Factory 첫 medium 기본값·토큰 20~25%↓), ③ 통과/실패 이상 채점(Box 함정 루브릭·반복 실행 일관성·토큰 1/3, Deloitte 놓친 버그+잘못된 경보 함께), ④ 평가 자체 점검(Optiver 나노초 타임스탬프 부동소수점 함정 96.3% vs 93.2%·8개 모델 중 1위·더 어려운 평가, Rogo 다 통과하는 과제 은퇴), 체크리스트 4개, 추천 읽을거리" },
     { file: "how-t-mobile-uses-claude.html", date: "2026-12-17", main: "Claude blog", cat: "Enterprise",
