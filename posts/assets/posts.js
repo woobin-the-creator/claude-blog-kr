@@ -135,6 +135,8 @@
       title: "에이전트 만들기: 서브에이전트를 메인 에이전트 루프로 합쳐야 할 때", nav: "서브에이전트를 메인 루프로 합치기 · 점진적 공개(스킬·도구 검색), 작업 완수 eval, 하나씩 합치고 비교, 팀은 스킬·도구를 소유" },
     { file: "solving-code-review-at-anthropic.html", date: "2026-10-15", main: "claude.dev", cat: "Engineering",
       title: "Claude Code 팀은 코드 리뷰를 어떻게 하는가", nav: "Claude Code 팀의 코드 리뷰 · 7겹 검사, 위험 비례 승인, 장애를 eval로, 리뷰 라운드 수렴, 사람이 결정하는 5곳" },
+    { file: "how-block-orchestrates-claude-fable-across-thousands-of-pull-requests.html", date: "2026-10-08", main: "Claude blog", cat: "Perspectives",
+      title: "Block은 수천 개의 pull request에 걸쳐 Claude Fable을 어떻게 오케스트레이션하는가", nav: "Block의 Claude Fable 오케스트레이션 · Block AI 역량 총괄 Bradley Axen 인터뷰, 회사 전체 코드 마이그레이션(PR 수천 개·수백만 줄)을 Fable이 오케스트레이션하고 Opus·Sonnet 워커 최대 수십 개가 파일 수정·테스트, 오픈소스 사람-에이전트 작업 공간 Buzz, 마이그레이션 하나에 PR 약 천 개 머지, 백만 줄 코드베이스 기술 부채 정리 에이전트(매일·매주), 기술 직군 전원 프런티어 모델 접근+모델 자동 선택기, 노력 수준은 모델×effort 격자로 벤치마크, 안전장치(main 머지·프로덕션 배포는 사람 2명 승인·원격 워크스테이션·네트워크 허용 목록·모델 루프 밖 regex·작은 분류기·모델 내장 안전장치), 조직 지식을 시스템 수준에서 기억" },
     { file: "building-effective-agent-automations.html", date: "2026-10-08", main: "claude.dev", cat: "Agents",
       title: "효과적인 에이전트 자동화 만들기", nav: "효과적인 에이전트 자동화 · Managed Agents 레퍼런스 구현, bookmark·ledger·vault·예산 상한, 흔한 실패 유형 6가지 규칙" },
     { file: "claude-code-in-the-cloud.html", date: "2026-10-06", main: "claude.dev", cat: "Playbooks",
