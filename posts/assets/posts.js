@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "talk-instead-of-type.html", date: "2026-12-17", main: "Claude blog", cat: "Product updates",
+      title: "더 많은 앱과 언어에서 Claude에게 타이핑 대신 말로 하세요", nav: "타이핑 대신 말로 · 퀵 라이트(quick write, 베타): Mac·Windows·Linux 데스크톱 앱에서 켜면 거의 모든 앱에 단축키 누른 채 받아쓰기(“3시, 아니 4시”→“4시”)·두 번째 단축키로 초안 작성·선택 텍스트 수정, 단축키 누를 때만 듣고 스크린샷 없음·오디오 미저장(텍스트는 저장)·학습 미사용, Free·Pro·Max·Ultra(Team·Enterprise 아직), 터미널·비밀번호 칸 미지원 / 받아쓰기 60개 언어(23→)·음성 모드 50개 언어(15→) / 실시간 통역(live translation, iPhone·Android, Pro·Max·Ultra) / 음성 모드로 작업 맡기기(슬라이드·문서·스프레드시트, Pro·Max·Ultra·Team) / Apple Watch·CarPlay" },
     { file: "offer-zero-data-retention-with-enterprise-frontier-safeguards.html", date: "2026-12-17", main: "Claude blog", cat: "Product updates",
       title: "Enterprise Frontier Safeguards로 자격을 갖춘 고객에게 데이터 무보존(Zero Data Retention)을 제공하세요", nav: "EFS ZDR을 내 고객에게 · 퍼블릭 베타, Claude 위 제품에서 고객에게 ZDR+자동 안전 모니터링(Fable 5.2 등 최상위 모델), 100곳+·Fortune 100의 1/4과 개발, Blitzy·Harvey·Rogo 인용, 분류기는 요청 단위·모니터링은 여러 요청 패턴, 보장 3가지(무보존·사람 검토 없음·학습 안 함), 스토리지 관리 주체(고객 vs 우리)·S3/GCS, 고객별 User Profile, Safety Case·SIEM 연동, Claude Platform·AWS·Bedrock·Google Cloud(Foundry 예정)" },
     { file: "how-teams-evaluate-new-models.html", date: "2026-12-17", main: "Claude blog", cat: "Best practices",
