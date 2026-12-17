@@ -145,6 +145,8 @@
       title: "에이전트 만들기: 서브에이전트를 메인 에이전트 루프로 합쳐야 할 때", nav: "서브에이전트를 메인 루프로 합치기 · 점진적 공개(스킬·도구 검색), 작업 완수 eval, 하나씩 합치고 비교, 팀은 스킬·도구를 소유" },
     { file: "solving-code-review-at-anthropic.html", date: "2026-10-15", main: "claude.dev", cat: "Engineering",
       title: "Claude Code 팀은 코드 리뷰를 어떻게 하는가", nav: "Claude Code 팀의 코드 리뷰 · 7겹 검사, 위험 비례 승인, 장애를 eval로, 리뷰 라운드 수렴, 사람이 결정하는 5곳" },
+    { file: "uber-s-ciso-on-building-an-insider-threat-program-for-ai.html", date: "2026-10-13", main: "Claude blog", cat: "Perspectives",
+      title: "Uber CISO가 말하는 AI를 위한 내부자 위협 프로그램 만들기", nav: "Uber CISO의 AI 내부자 위협 프로그램 · Philip Martin 인터뷰, 하루 4천만 건 이동·배달, 위협 모델링 컨텍스트를 Claude Fable이 코드·설계 문서·티켓에서 스스로 수집, 서비스마다 전담 에이전트끼리 위협 모델 대화, Enterprise Frontier Safeguards(허락 없이 Anthropic 데이터 접근 불가·조치 통제권은 Uber), 오픈소스 ADR(AI Detection and Response)로 하네스 실시간 텔레메트리·조치+Anthropic 분류기 출력 통합·LLM 게이트웨이, 방어 우선순위(실시간 탐지·개입, 새 행동 패턴 순환 발견), 직원처럼 모델에도 내부자 위협 프로그램 필요" },
     { file: "how-block-orchestrates-claude-fable-across-thousands-of-pull-requests.html", date: "2026-10-08", main: "Claude blog", cat: "Perspectives",
       title: "Block은 수천 개의 pull request에 걸쳐 Claude Fable을 어떻게 오케스트레이션하는가", nav: "Block의 Claude Fable 오케스트레이션 · Block AI 역량 총괄 Bradley Axen 인터뷰, 회사 전체 코드 마이그레이션(PR 수천 개·수백만 줄)을 Fable이 오케스트레이션하고 Opus·Sonnet 워커 최대 수십 개가 파일 수정·테스트, 오픈소스 사람-에이전트 작업 공간 Buzz, 마이그레이션 하나에 PR 약 천 개 머지, 백만 줄 코드베이스 기술 부채 정리 에이전트(매일·매주), 기술 직군 전원 프런티어 모델 접근+모델 자동 선택기, 노력 수준은 모델×effort 격자로 벤치마크, 안전장치(main 머지·프로덕션 배포는 사람 2명 승인·원격 워크스테이션·네트워크 허용 목록·모델 루프 밖 regex·작은 분류기·모델 내장 안전장치), 조직 지식을 시스템 수준에서 기억" },
     { file: "building-effective-agent-automations.html", date: "2026-10-08", main: "claude.dev", cat: "Agents",
