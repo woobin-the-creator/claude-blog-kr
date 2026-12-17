@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "the-path-to-an-ai-native-sdlc-where-and-how-to-start.html", date: "2026-12-17", main: "Claude blog", cat: "Best practices",
+      title: "AI 네이티브 SDLC로 가는 길: 어디서, 어떻게 시작할까", nav: "AI 네이티브 SDLC 시작하기 · Louis Claxton, 플레이북 후속편 “어떻게 시작하나요?”, 사전 조건 6가지(매주 실제 업무에 Claude Code·Stripe 1,370명 무설정 배포, 저장소 지도+짧은 CLAUDE.md·Claude Ship은 GitHub+Team/Enterprise·ZDR/HIPAA/CMEK 불가, 텔레메트리, 샌드박스 권한 프롬프트 84%↓, 명령 하나로 테스트·검증 스킬·MCP, DRI+챔피언), 1단계 목표(속도 1·품질 1, 예: 30일 내 티켓→배포 중앙값 20→15일·회귀율 유지, Claude Code 팀 PR 2배·되돌림 40%↓, Intercom, Salesforce effective output, 위험 3등급 탐색/일상/핵심, Claude Approvals 분류기, Block “병합·배포는 사람”, /eval-builder 작은 평가 세트, 책임자 5역할), 2단계 병목(단계별 대기 측정 표, 크롤·워크·런, 단계별 흔한 문제·진행 표: intent.md·spec.md·auto 모드·/verify·/ship·PR Steward·Claude Security·Claude Tag), 3단계 해결(워크숍 체크리스트 6개, 섀도 모드 먼저, 30일 2×2 판정, 표준 공유·관리형 설정), 다음 병목은 테스트·CI, FAQ 7개(마크다운 이전·코드 안 읽기·레거시·모노레포·여러 저장소·여러 팀)" },
     { file: "talk-instead-of-type.html", date: "2026-12-17", main: "Claude blog", cat: "Product updates",
       title: "더 많은 앱과 언어에서 Claude에게 타이핑 대신 말로 하세요", nav: "타이핑 대신 말로 · 퀵 라이트(quick write, 베타): Mac·Windows·Linux 데스크톱 앱에서 켜면 거의 모든 앱에 단축키 누른 채 받아쓰기(“3시, 아니 4시”→“4시”)·두 번째 단축키로 초안 작성·선택 텍스트 수정, 단축키 누를 때만 듣고 스크린샷 없음·오디오 미저장(텍스트는 저장)·학습 미사용, Free·Pro·Max·Ultra(Team·Enterprise 아직), 터미널·비밀번호 칸 미지원 / 받아쓰기 60개 언어(23→)·음성 모드 50개 언어(15→) / 실시간 통역(live translation, iPhone·Android, Pro·Max·Ultra) / 음성 모드로 작업 맡기기(슬라이드·문서·스프레드시트, Pro·Max·Ultra·Team) / Apple Watch·CarPlay" },
     { file: "offer-zero-data-retention-with-enterprise-frontier-safeguards.html", date: "2026-12-17", main: "Claude blog", cat: "Product updates",
