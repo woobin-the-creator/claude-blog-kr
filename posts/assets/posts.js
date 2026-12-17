@@ -139,6 +139,8 @@
       title: "Block은 수천 개의 pull request에 걸쳐 Claude Fable을 어떻게 오케스트레이션하는가", nav: "Block의 Claude Fable 오케스트레이션 · Block AI 역량 총괄 Bradley Axen 인터뷰, 회사 전체 코드 마이그레이션(PR 수천 개·수백만 줄)을 Fable이 오케스트레이션하고 Opus·Sonnet 워커 최대 수십 개가 파일 수정·테스트, 오픈소스 사람-에이전트 작업 공간 Buzz, 마이그레이션 하나에 PR 약 천 개 머지, 백만 줄 코드베이스 기술 부채 정리 에이전트(매일·매주), 기술 직군 전원 프런티어 모델 접근+모델 자동 선택기, 노력 수준은 모델×effort 격자로 벤치마크, 안전장치(main 머지·프로덕션 배포는 사람 2명 승인·원격 워크스테이션·네트워크 허용 목록·모델 루프 밖 regex·작은 분류기·모델 내장 안전장치), 조직 지식을 시스템 수준에서 기억" },
     { file: "building-effective-agent-automations.html", date: "2026-10-08", main: "claude.dev", cat: "Agents",
       title: "효과적인 에이전트 자동화 만들기", nav: "효과적인 에이전트 자동화 · Managed Agents 레퍼런스 구현, bookmark·ledger·vault·예산 상한, 흔한 실패 유형 6가지 규칙" },
+    { file: "how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases.html", date: "2026-10-06", main: "Claude blog", cat: "Perspectives",
+      title: "Comcast와 Booz Allen은 Claude Mythos로 어떻게 익스플로잇 체인을 찾고 코드베이스를 지키는가", nav: "Comcast·Booz Allen의 Claude Mythos 보안 활용 · Project Glasswing·확장된 사이버 검증 프로그램(CVP), 단일 취약점보다 익스플로잇 체인(사소한 약점 연결)이 추적하기 어렵다, Comcast 258개 핵심 시스템·약 1억 7천만 줄 평가에서 공개 플랫폼 인증 우회 취약점 발견·악용 전 수정, Noopur Davis “발견은 쉬워졌고 검증이 새 병목”·발견 사항→취약점→악용 가능 구분, 조기 접근으로 이해 1년 단축, Booz Allen 짧은 평가 기간·코드·설정·아이덴티티·배포 경계 넘는 추론(Sahil Sanghvi), 부팅 코드 잠금/삭제 보안 키 미보호 사례(두 언어·두 프로그램에 걸친 설정 추적), 분석가 1명이 12일에 138개 저장소·프로덕션 시스템 8개 검토(Brad Medairy), 사이버 킬 체인 자율 수행·지속적 검토 필요" },
     { file: "claude-code-in-the-cloud.html", date: "2026-10-06", main: "claude.dev", cat: "Playbooks",
       title: "클라우드에서 쓰는 Claude Code: 클라우드 세션 현장 가이드", nav: "Claude Code 클라우드 세션 현장 가이드 · 작업마다 VM 하나, 병렬 워크플로우 7가지, GitHub 연결 한 번에 성공하기" },
     { file: "getting-started-with-claude-code-mods.html", date: "2026-10-01", main: "claude.dev", cat: "Tutorials",
