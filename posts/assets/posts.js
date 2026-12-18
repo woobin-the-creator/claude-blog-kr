@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "morgan-stanley-works-with-claude.html", date: "2026-12-18", main: "Claude blog", cat: "Enterprise",
+      title: "모건 스탠리, Claude와 함께 재무 불일치를 조사하고 펀드 관리를 돕다", nav: "모건 스탠리의 Claude 에이전트 · 월말 장부 마감 때 컨트롤러가 여러 시스템에 걸쳐 불일치(브레이크) 추적, Claude Sonnet 4.6으로 5개월 안에 에이전트 개발·프로덕션 운영(첫 달 브레이크 1만 8,000건 조사·원인 파악, 검토용 조치 제안), Opus 5.5로 이전 계획, CFO Sharon Yeshaya 인용, 모건 스탠리 펀드 서비스(헤지펀드 350곳+·관리 자산 약 1조 달러)는 일일 대사·월간 NAV·투자자 서비스·재무 보고·세무에 Opus 5.5 에이전트, CEO Jessica Zoob “사업 자체를 에이전트화”, 감독·통제·결과 책임은 사람, 공유 기술·테스트·모니터링으로 기존 에이전트 재사용" },
     { file: "the-path-to-an-ai-native-sdlc-where-and-how-to-start.html", date: "2026-12-17", main: "Claude blog", cat: "Best practices",
       title: "AI 네이티브 SDLC로 가는 길: 어디서, 어떻게 시작할까", nav: "AI 네이티브 SDLC 시작하기 · Louis Claxton, 플레이북 후속편 “어떻게 시작하나요?”, 사전 조건 6가지(매주 실제 업무에 Claude Code·Stripe 1,370명 무설정 배포, 저장소 지도+짧은 CLAUDE.md·Claude Ship은 GitHub+Team/Enterprise·ZDR/HIPAA/CMEK 불가, 텔레메트리, 샌드박스 권한 프롬프트 84%↓, 명령 하나로 테스트·검증 스킬·MCP, DRI+챔피언), 1단계 목표(속도 1·품질 1, 예: 30일 내 티켓→배포 중앙값 20→15일·회귀율 유지, Claude Code 팀 PR 2배·되돌림 40%↓, Intercom, Salesforce effective output, 위험 3등급 탐색/일상/핵심, Claude Approvals 분류기, Block “병합·배포는 사람”, /eval-builder 작은 평가 세트, 책임자 5역할), 2단계 병목(단계별 대기 측정 표, 크롤·워크·런, 단계별 흔한 문제·진행 표: intent.md·spec.md·auto 모드·/verify·/ship·PR Steward·Claude Security·Claude Tag), 3단계 해결(워크숍 체크리스트 6개, 섀도 모드 먼저, 30일 2×2 판정, 표준 공유·관리형 설정), 다음 병목은 테스트·CI, FAQ 7개(마크다운 이전·코드 안 읽기·레거시·모노레포·여러 저장소·여러 팀)" },
     { file: "talk-instead-of-type.html", date: "2026-12-17", main: "Claude blog", cat: "Product updates",
