@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "salesforce-meir-amiel-on-why-safeguards-belong-in-architecture.html", date: "2026-12-18", main: "Claude blog", cat: "Perspectives",
+      title: "Salesforce의 Meir Amiel이 말하는, 안전장치가 아키텍처에 들어가야 하는 이유", nav: "Salesforce Meir Amiel 인터뷰 · 최고 신뢰·인프라 책임자, 20년 넘은 고객 데이터 신뢰, 모델이 유능해질수록 주변 시스템 기준도 상향·보안·개인정보·통제는 처음부터 아키텍처에, 프런티어 위험 대비와 고객의 프라이버시·규제 의무·통제 감사·증명 능력을 같은 비중으로, Enterprise Frontier Safeguards 비공개 베타 참여·정책이 아닌 아키텍처 수준 협력, 자동화된 검토는 기계 전용·일시적(메모리 분석·미보존·탐지 결과와 운영 신호만 출력), 신뢰할 길을 안 주면 고객이 스스로 찾다 실수, 보안 리더에게 던질 질문(키는 누가·데이터는 어디·운영자 몰래 접근·소프트웨어 침해 시, 무엇을 분석·누가 접근·무엇을 보존·무엇이 나오고 어디 저장), 민감·규제 워크로드로 확대, Salesforce Ventures는 Anthropic 투자자" },
     { file: "morgan-stanley-works-with-claude.html", date: "2026-12-18", main: "Claude blog", cat: "Enterprise",
       title: "모건 스탠리, Claude와 함께 재무 불일치를 조사하고 펀드 관리를 돕다", nav: "모건 스탠리의 Claude 에이전트 · 월말 장부 마감 때 컨트롤러가 여러 시스템에 걸쳐 불일치(브레이크) 추적, Claude Sonnet 4.6으로 5개월 안에 에이전트 개발·프로덕션 운영(첫 달 브레이크 1만 8,000건 조사·원인 파악, 검토용 조치 제안), Opus 5.5로 이전 계획, CFO Sharon Yeshaya 인용, 모건 스탠리 펀드 서비스(헤지펀드 350곳+·관리 자산 약 1조 달러)는 일일 대사·월간 NAV·투자자 서비스·재무 보고·세무에 Opus 5.5 에이전트, CEO Jessica Zoob “사업 자체를 에이전트화”, 감독·통제·결과 책임은 사람, 공유 기술·테스트·모니터링으로 기존 에이전트 재사용" },
     { file: "the-path-to-an-ai-native-sdlc-where-and-how-to-start.html", date: "2026-12-17", main: "Claude blog", cat: "Best practices",
