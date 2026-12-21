@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "claude-3d-builds.html", date: "2026-12-21", main: "Claude blog", cat: "Product updates",
+      title: "Claude 3D Builds로 아이디어를 실제 물건으로 만드세요", nav: "Claude 3D Builds(베타) · 3D 물체를 디자인하는 새 아티팩트, CAD 경험 불필요, Opus 5.6·Sonnet 5.6의 시각적 추론·공간 인식 향상, Pro·Max·Ultra 베타, 디자인하기(설명·사진·스케치·CAD 파일, 채팅·디자인에 직접 코멘트·크기·사양 조정, 이전 버전 복원)·시험하기(물리 시뮬레이션·응력 테스트, 하중·안전 부품은 실제로도 시험)·만들기(부품·제작법·조립, 3D 프린팅 소프트웨어·다른 CAD·인쇄용 템플릿), LED 디스플레이 벽걸이 케이스·날개 달린 유니콘(Fable 5.2) 예시, 프롬프트 2개(창문 아래 책장·기어 유니콘), 사용량 한도에 포함·무기·저작권 캐릭터 거절" },
     { file: "getting-the-most-out-of-opus-5-6.html", date: "2026-12-21", main: "claude.dev", cat: "Playbooks",
       title: "Opus 5.6 제대로 활용하기", nav: "Opus 5.6 제대로 활용하기 · Addy Osmani, Opus 5.5 대비 같은 프롬프트 비교(공룡 3D 영상 32시간·눈꺼풀·비늘·햇빛), 빠른 팁 5개, 문제 전체를 맡기기(체스 엔진 1시간·자기 대국 신경망 스스로 학습·Opus 5.5에 98승 2무·Fable 5.2에 93승 6무 1패, 컨테이너 항구 360 vs 89개·트럭 경로, 사진 29종 1장씩 분류 50% vs 28%, 브라우저 속 컴퓨터 부팅 35초 vs 2분, Python-Markdown 병목 0.03초 vs 3.96초), 도면·스크린샷(필라델피아 집회소 보수 도면 12장→3D+입찰 워크시트·“맞지 않는 것도 알려 줘”, 화이트보드 스케치→앱, Claude Motion 인포그래픽 애니메이션), 중간 요구사항 변경(모터 코일 회로 기판 구멍 12→22mm·70개 검사), 마우스(300·144조각 퍼즐·6분 계획·조작법 상세히), 애니메이션(코드로 렌더링·C++ 레이 트레이서·60fps vs 오프라인), 점검량 정하기(후속 요청 구체적으로·서브에이전트 블라인드 리뷰·CLAUDE.md 테스트 상한·“약 60분”·진행 보고·다른 봇 맹신 금지·/doctor prompt-audit·medium부터), Fable 5.2 비교(축구 로봇 126/144·112/144, 작업별 모델 표), 차단 시 /feedback, API 설정(max_tokens 128k·compaction 16k/64k·1시간 캐시·thinking 토큰 수 베타 헤더·이전 메시지 수정 시 400·stop_reason schema_enforcement_failed·리서치 시스템 프롬프트)" },
     { file: "seven-security-projects-defenders-start-now.html", date: "2026-12-18", main: "Claude blog", cat: "Best practices",
