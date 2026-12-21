@@ -11,6 +11,8 @@
  */
 (function () {
   window.CBK_POSTS = [
+    { file: "getting-the-most-out-of-opus-5-6.html", date: "2026-12-21", main: "claude.dev", cat: "Playbooks",
+      title: "Opus 5.6 제대로 활용하기", nav: "Opus 5.6 제대로 활용하기 · Addy Osmani, Opus 5.5 대비 같은 프롬프트 비교(공룡 3D 영상 32시간·눈꺼풀·비늘·햇빛), 빠른 팁 5개, 문제 전체를 맡기기(체스 엔진 1시간·자기 대국 신경망 스스로 학습·Opus 5.5에 98승 2무·Fable 5.2에 93승 6무 1패, 컨테이너 항구 360 vs 89개·트럭 경로, 사진 29종 1장씩 분류 50% vs 28%, 브라우저 속 컴퓨터 부팅 35초 vs 2분, Python-Markdown 병목 0.03초 vs 3.96초), 도면·스크린샷(필라델피아 집회소 보수 도면 12장→3D+입찰 워크시트·“맞지 않는 것도 알려 줘”, 화이트보드 스케치→앱, Claude Motion 인포그래픽 애니메이션), 중간 요구사항 변경(모터 코일 회로 기판 구멍 12→22mm·70개 검사), 마우스(300·144조각 퍼즐·6분 계획·조작법 상세히), 애니메이션(코드로 렌더링·C++ 레이 트레이서·60fps vs 오프라인), 점검량 정하기(후속 요청 구체적으로·서브에이전트 블라인드 리뷰·CLAUDE.md 테스트 상한·“약 60분”·진행 보고·다른 봇 맹신 금지·/doctor prompt-audit·medium부터), Fable 5.2 비교(축구 로봇 126/144·112/144, 작업별 모델 표), 차단 시 /feedback, API 설정(max_tokens 128k·compaction 16k/64k·1시간 캐시·thinking 토큰 수 베타 헤더·이전 메시지 수정 시 400·stop_reason schema_enforcement_failed·리서치 시스템 프롬프트)" },
     { file: "seven-security-projects-defenders-start-now.html", date: "2026-12-18", main: "Claude blog", cat: "Best practices",
       title: "방어자가 지금 시작해야 할 7가지 보안 프로젝트", nav: "방어자를 위한 7가지 장기 보안 프로젝트 · Anthropic 사이버보안 리드 Michael Moore, 에이전트가 쓸 수 있는 관측 가능성(로그 통합·OCSF 정규화·읽기 전용 컨텍스트), 늘 최신인 자산 지도, 회복력·유연성 인프라(불변 백업·워크로드 ID·이그레스 차단), 취약점·패치 기간 단축(EPSS·SSVC·사전 승인 변경·롤백), 모든 PR에 AI 보안 리뷰·위협 모델, 더 빠르고 겹치는 사고 대비(자동 격리·테이블탑), 양자내성암호(PQC) 전환 가속, 프로젝트별 소유자·예산·지표" },
     { file: "salesforce-meir-amiel-on-why-safeguards-belong-in-architecture.html", date: "2026-12-18", main: "Claude blog", cat: "Perspectives",
